@@ -1,40 +1,139 @@
-<<<<<<< HEAD
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌱 KrishiSense - AI Powered Smart Farming Assistant
 
-## Getting Started
+## 📌 Project Overview
 
-First, run the development server:
+KrishiSense is an AI-powered smart farming platform designed to help farmers make better agricultural decisions using technology. The platform provides crop recommendations, disease detection, weather insights, market information, and digital farming assistance.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The project focuses on supporting farmers in the Konkan region by providing simple, accessible, and intelligent solutions for improving productivity and reducing farming challenges.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🎯 Problem Statement
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Farmers often face difficulties in selecting suitable crops, identifying plant diseases, understanding weather conditions, and accessing market information. Lack of proper guidance can lead to crop loss and reduced income.
 
-## Learn More
+KrishiSense aims to solve these problems by providing AI-based recommendations and useful farming insights through a modern digital platform.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 💡 Solution
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+KrishiSense provides an intelligent farming assistant that helps farmers with:
 
-## Deploy on Vercel
+* 🌾 AI-based crop recommendations
+* 🍃 Plant disease detection using leaf images
+* 🌦 Weather information and farming suggestions
+* 🧪 Soil health analysis
+* 💰 Market price insights
+* 🤖 AI farming assistant
+* 🏛 Government agriculture schemes information
+* 🌐 Marathi and English language support
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-=======
-# Krishisense
->>>>>>> 372354ecb27855b8d0d1415e6da5bc54ca367f66
+## ✨ Key Features
+
+### 🌱 Smart Crop Recommendation
+
+* Suggests suitable crops based on:
+
+  * Soil type
+  * Season
+  * Location
+  * Water availability
+
+### 🍂 Disease Detection
+
+* Upload crop leaf images
+* AI analyzes the image
+* Provides:
+
+  * Disease identification
+  * Treatment suggestions
+  * Prevention methods
+
+### 📊 Farmer Dashboard
+
+Includes:
+
+* Weather updates
+* Soil health status
+* Recommended crops
+* Market prices
+* Daily farming tasks
+
+### 🏛 Government Schemes
+
+Provides information about agriculture-related schemes and farmer benefits.
+
+### 🌍 Language Support
+
+* English
+* Marathi
+
+---
+
+## 🎨 Design & UI
+
+The project follows a modern AI dashboard design approach:
+
+* Glassmorphism UI
+* Nature-inspired color palette
+* Smooth animations
+* Responsive design
+* Modern cards and dashboards
+* User-friendly interface
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* Next.js
+* React.js
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+
+### AI / Machine Learning
+
+* Python
+* TensorFlow
+* Machine Learning Models
+
+### Data Processing
+
+* Pandas
+* NumPy
+
+### Visualization
+
+* Matplotlib
+* Chart Libraries
+
+
+## 🚀 Future Enhancements
+
+* Real-time weather API integration
+* Voice-based farming assistant
+* Mobile application
+* IoT-based soil monitoring
+* Advanced AI crop prediction models
+* Farmer community platform
+
+---
+
+
+
+## 🌟 Vision
+
+KrishiSense aims to bridge the gap between farmers and modern technology by providing intelligent, simple, and accessible digital farming solutions.
+
+## 👩‍💻 Developed By
+
+**Sabahat**  
+AI & Machine Learning Enthusiast  
+Hackathon Project - KrishiSense
+
+
